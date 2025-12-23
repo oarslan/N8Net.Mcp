@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "N8Net.Client", "N8Net.Client\N8Net.Client.csproj", "{EE75C071-B69F-473F-A357-2E458B00FA65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "N8Net.Tests", "N8Net.Tests\N8Net.Tests.csproj", "{A89E86BA-318E-477F-B460-E1A80EF4D657}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "N8Net.Mcp", "N8Net.Mcp\N8Net.Mcp.csproj", "{C664FB8E-087B-4C86-BDEF-3884BD33D9AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE75C071-B69F-473F-A357-2E458B00FA65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE75C071-B69F-473F-A357-2E458B00FA65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE75C071-B69F-473F-A357-2E458B00FA65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE75C071-B69F-473F-A357-2E458B00FA65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A89E86BA-318E-477F-B460-E1A80EF4D657}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A89E86BA-318E-477F-B460-E1A80EF4D657}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A89E86BA-318E-477F-B460-E1A80EF4D657}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A89E86BA-318E-477F-B460-E1A80EF4D657}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C664FB8E-087B-4C86-BDEF-3884BD33D9AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C664FB8E-087B-4C86-BDEF-3884BD33D9AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C664FB8E-087B-4C86-BDEF-3884BD33D9AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C664FB8E-087B-4C86-BDEF-3884BD33D9AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
